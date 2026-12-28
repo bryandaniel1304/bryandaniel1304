@@ -1,0 +1,43 @@
+# Bryan Daniel Angelino
+
+**Developer web, mobile & antarmuka 3D interaktif.**
+
+Saya membangun aplikasi yang menyelesaikan masalah nyata — dari kas RT dan tagihan kos sampai toko 3D yang bisa dijelajahi di browser. Fokus saya: produk web yang rapi (Laravel/Livewire, Next.js), aplikasi mobile (Flutter, Kotlin), dan pengalaman interaktif dengan WebGL.
+
+## Proyek unggulan
+
+| Proyek | Ringkasan | Stack | Buka |
+| --- | --- | --- | --- |
+| **UNIQLO — LifeWear in Motion** | Redesign editorial homepage UNIQLO Indonesia: sculpture pita 3D WebGL, runway kampanye horizontal, The Edit 3D, orb GLSL, pencarian ⌘K, tas & wishlist | Next.js 16 · React Three Fiber · GLSL · Motion | [Repo](https://github.com/bryandaniel1304/uniqlo-recreate) |
+| **UNIQLO Homepage Clone** | Replika pixel-faithful homepage UNIQLO Indonesia; reverse engineering berbasis bukti + 46 automated interaction checks | Next.js · TypeScript · Playwright | [Repo](https://github.com/bryandaniel1304/uniqlo-clone) |
+| **KosKita** | Platform pencarian & rekomendasi kos adaptif (hybrid filtering + user profiling untuk cold-start); skripsi | Flutter · Laravel · MySQL · Android | [Live](https://koskita.kreasidigital-si.my.id) · [Repo](https://github.com/bryandaniel1304/koskita) |
+| **SIPETIK** | Early-warning IoT + computer vision untuk sawah: monitoring lingkungan ESP32 dan deteksi hama/penyakit daun | ESP32 · YOLO · Laravel | [Repo](https://github.com/bryandaniel1304/SIPETIK) · [Demo video](https://drive.google.com/file/d/1TMtLovYgLjcdAHoGpj5vdCBZbZoz2qCk/view?usp=sharing) |
+| **Odd & Daily** | Toko 3D yang bisa dijelajahi: keranjang, pencarian, checkout, dan struk — tanpa build step | Three.js · WebGL · JavaScript | [Live](https://bryandaniel1304.github.io/odd-and-daily/) · [Repo](https://github.com/bryandaniel1304/odd-and-daily) |
+| **Capsa Banting Online** | Game kartu multiplayer real-time untuk main bareng teman: room code, bot, chip virtual | Node.js · WebSocket · JavaScript | [Repo](https://github.com/bryandaniel1304/capsa-banting-online) |
+
+## Proyek web & aplikasi lain
+
+**Laravel + Livewire**
+
+- [SIWARGA](https://github.com/bryandaniel1304/siwarga) — sistem kas & iuran warga RT/RW; setiap saldo bisa ditelusuri ke transaksinya.
+- [TOKOBON](https://github.com/bryandaniel1304/TOKOBON) — buku utang & nota digital untuk toko bangunan, kelontong, dan grosir.
+- [KOSMETER](https://github.com/bryandaniel1304/kosmeter) — input meteran listrik massal dan tagihan kos otomatis.
+- [ARISANKU](https://github.com/bryandaniel1304/arisanku) — manajemen arisan dengan undian commit-reveal yang bisa diverifikasi.
+- [INGETIN](https://github.com/bryandaniel1304/ingetin) — pengingat masa berlaku STNK, SIM, paspor, garansi, dan servis.
+- [ANTREE](https://github.com/bryandaniel1304/antree) — fondasi backend & mesin booking untuk antrean layanan lokal (tahap pengembangan).
+
+**Keuangan & AI**
+
+- [Ledgerly — Personal Money Manager](https://github.com/bryandaniel1304/personal-money-manager) — dashboard keuangan privacy-first, data di browser; [live demo](https://bryandaniel1304.github.io/personal-money-manager/).
+- [AI Money Tracker](https://github.com/bryandaniel1304/money-tracker) — pencatatan keuangan dengan AI auto-categorization, chat asisten, web Next.js + Android Kotlin, backend Supabase.
+
+## Teknologi
+
+- **Web:** Laravel, Livewire, PHP, Next.js, React, TypeScript, Tailwind CSS
+- **3D & interaktif:** Three.js, React Three Fiber, GLSL, Motion
+- **Mobile & data:** Flutter, Kotlin, Jetpack Compose, Supabase, MySQL, SQLite
+
+## Catatan
+
+- Semua repo publik di atas bisa dibuka langsung; beberapa proyek klien/riset lainnya bersifat privat.
+- Proyek yang memakai merek atau aset pihak ketiga (mis. UNIQLO) adalah karya belajar/portofolio dan tidak berafiliasi dengan pemilik merek.
