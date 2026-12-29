@@ -8,6 +8,7 @@ Saya membangun aplikasi yang menyelesaikan masalah nyata — dari kas RT dan tag
 
 | Proyek | Ringkasan | Stack | Buka |
 | --- | --- | --- | --- |
+| **TikTok Clone — Demo** | Clone TikTok yang jalan beneran: feed video vertikal autoplay, double-tap suka, komentar, share & kirim video ke DM, Jelajah, unggah video (galeri/demo), profil, aktivitas, chat + balasan otomatis — 73 cek interaksi | Expo SDK 58 · React Native · expo-video · TypeScript | [Repo](https://github.com/bryandaniel1304/tiktok-clone) |
 | **Prism — Social App** | Aplikasi media sosial nyata: akun, unggah foto, momen & Reels, cerita 24 jam, jelajah, chat real-time, notifikasi, profil — mobile app Expo + API Node/SQLite milik sendiri | Expo SDK 58 · React Native · Node 22 · SQLite · WebSocket | [Repo](https://github.com/bryandaniel1304/prism-mobile) |
 | **Instagram / Prism — Recreate** | Reimagining editorial Instagram: hero WebGL kartu foto mengorbit orb chrome, bento feed, Reels, jelajah cobalt, pesan, profil — 192 cek interaksi | Next.js 16 · React Three Fiber · Motion · TypeScript | [Repo](https://github.com/bryandaniel1304/instagram-recreate) |
 | **UNIQLO — LifeWear in Motion** | Redesign editorial homepage UNIQLO Indonesia: sculpture pita 3D WebGL, runway kampanye horizontal, The Edit 3D, orb GLSL, pencarian ⌘K, tas & wishlist | Next.js 16 · React Three Fiber · GLSL · Motion | [Repo](https://github.com/bryandaniel1304/uniqlo-recreate) |
