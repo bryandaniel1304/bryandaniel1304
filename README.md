@@ -8,6 +8,8 @@ Saya membangun aplikasi yang menyelesaikan masalah nyata — dari kas RT dan tag
 
 | Proyek | Ringkasan | Stack | Buka |
 | --- | --- | --- | --- |
+| **Prism — Social App** | Aplikasi media sosial nyata: akun, unggah foto, momen & Reels, cerita 24 jam, jelajah, chat real-time, notifikasi, profil — mobile app Expo + API Node/SQLite milik sendiri | Expo SDK 58 · React Native · Node 22 · SQLite · WebSocket | [Repo](https://github.com/bryandaniel1304/prism-mobile) |
+| **Instagram / Prism — Recreate** | Reimagining editorial Instagram: hero WebGL kartu foto mengorbit orb chrome, bento feed, Reels, jelajah cobalt, pesan, profil — 192 cek interaksi | Next.js 16 · React Three Fiber · Motion · TypeScript | [Repo](https://github.com/bryandaniel1304/instagram-recreate) |
 | **UNIQLO — LifeWear in Motion** | Redesign editorial homepage UNIQLO Indonesia: sculpture pita 3D WebGL, runway kampanye horizontal, The Edit 3D, orb GLSL, pencarian ⌘K, tas & wishlist | Next.js 16 · React Three Fiber · GLSL · Motion | [Repo](https://github.com/bryandaniel1304/uniqlo-recreate) |
 | **UNIQLO Homepage Clone** | Replika pixel-faithful homepage UNIQLO Indonesia; reverse engineering berbasis bukti + 46 automated interaction checks | Next.js · TypeScript · Playwright | [Repo](https://github.com/bryandaniel1304/uniqlo-clone) |
 | **KosKita** | Platform pencarian & rekomendasi kos adaptif (hybrid filtering + user profiling untuk cold-start); skripsi | Flutter · Laravel · MySQL · Android | [Live](https://koskita.kreasidigital-si.my.id) · [Repo](https://github.com/bryandaniel1304/koskita) |
