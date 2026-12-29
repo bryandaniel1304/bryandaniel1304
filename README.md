@@ -15,6 +15,7 @@ Saya membangun aplikasi yang menyelesaikan masalah nyata — dari kas RT dan tag
 | **Instagram / Prism — Recreate** | Reimagining editorial Instagram: hero WebGL kartu foto mengorbit orb chrome, bento feed, Reels, jelajah cobalt, pesan, profil — 192 cek interaksi | Next.js 16 · React Three Fiber · Motion · TypeScript | [Repo](https://github.com/bryandaniel1304/instagram-recreate) |
 | **UNIQLO — LifeWear in Motion** | Redesign editorial homepage UNIQLO Indonesia: sculpture pita 3D WebGL, runway kampanye horizontal, The Edit 3D, orb GLSL, pencarian ⌘K, tas & wishlist | Next.js 16 · React Three Fiber · GLSL · Motion | [Repo](https://github.com/bryandaniel1304/uniqlo-recreate) |
 | **UNIQLO Homepage Clone** | Replika pixel-faithful homepage UNIQLO Indonesia; reverse engineering berbasis bukti + 46 automated interaction checks | Next.js · TypeScript · Playwright | [Repo](https://github.com/bryandaniel1304/uniqlo-clone) |
+| **Holywings Homepage Clone** | Replika homepage Holywings Group: promo popup, header scroll, drawer mobile, modal bahasa, booking engine demo, tab & carousel brand dengan hover video, events, coverflow artis 3D, news, footer — 82 cek interaksi | Next.js 16 · TypeScript · Playwright | [Repo](https://github.com/bryandaniel1304/holywings-clone) |
 | **KosKita** | Platform pencarian & rekomendasi kos adaptif (hybrid filtering + user profiling untuk cold-start); skripsi | Flutter · Laravel · MySQL · Android | [Live](https://koskita.kreasidigital-si.my.id) · [Repo](https://github.com/bryandaniel1304/koskita) |
 | **SIPETIK** | Early-warning IoT + computer vision untuk sawah: monitoring lingkungan ESP32 dan deteksi hama/penyakit daun | ESP32 · YOLO · Laravel | [Repo](https://github.com/bryandaniel1304/SIPETIK) · [Demo video](https://drive.google.com/file/d/1TMtLovYgLjcdAHoGpj5vdCBZbZoz2qCk/view?usp=sharing) |
 | **Odd & Daily** | Toko 3D yang bisa dijelajahi: keranjang, pencarian, checkout, dan struk — tanpa build step | Three.js · WebGL · JavaScript | [Live](https://bryandaniel1304.github.io/odd-and-daily/) · [Repo](https://github.com/bryandaniel1304/odd-and-daily) |
@@ -45,4 +46,4 @@ Saya membangun aplikasi yang menyelesaikan masalah nyata — dari kas RT dan tag
 ## Catatan
 
 - Semua repo publik di atas bisa dibuka langsung; beberapa proyek klien/riset lainnya bersifat privat.
-- Proyek yang memakai merek atau aset pihak ketiga (mis. UNIQLO) adalah karya belajar/portofolio dan tidak berafiliasi dengan pemilik merek.
+- Proyek yang memakai merek atau aset pihak ketiga (mis. UNIQLO, Holywings) adalah karya belajar/portofolio dan tidak berafiliasi dengan pemilik merek.
